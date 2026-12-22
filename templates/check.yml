@@ -1,0 +1,13 @@
+name: 检查网页
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 首页在不在
+        run: test -f index.html
+      - name: 有没有把密钥文件传上来
+        run: test ! -f .env

@@ -1,0 +1,21 @@
+# 密钥和密码
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*
+id_rsa*
+id_ed25519*
+
+# 装出来的、跑出来的，不用传
+node_modules/
+.venv/
+__pycache__/
+dist/
+*.log
+
+# 系统自己生成的
+.DS_Store
+Thumbs.db
